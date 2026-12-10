@@ -9,6 +9,10 @@
 ver=2.39.27
 apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.39.27.apk
 apksha=6358fa4a93e33281ce4526cdd71c6326bc7363953a04ada60a3d20b0c72ef90c
+instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.26-to-2.39.27.odp
+instinct-patch-1-sha=19148ff67aee9b73c2da4a93ce7b561e0a51852bcb2819090b19a3f8372923ee
+instinct-patch-1-size=329350
+instinct-patch-1-from=2.39.26
 
 # سعر لون الطلقات في المتجر (بالعملات)
 tr=150
