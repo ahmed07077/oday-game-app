@@ -2,73 +2,59 @@
 # ارفع الملف ده في جذر الريبو: https://github.com/ahmed07077/oday-game-app  (فرع main)
 # التطبيق بيقراه كل ٣ ساعات وعند «فحص التحديث»، ولو النت قطع أو الملف مش موجود بيفضل شغال بآخر نسخة محفوظة.
 # أي سطر غلط بيتشال لوحده والباقي بيتنفذ. اللي هنا هو نفس القيم اللي جوه التطبيق، فلو مسحت الملف مفيش حاجة هتتغير.
-
 # ===== التحديث من جوه التطبيق =====
 # غيّر التلاتة دول مع كل بناء جديد. اللينك لازم يكون دائم على GitHub (مش gofile ولا أي لينك مؤقت).
 # التطبيق بيقارن ver بالنسخة اللي على الموبايل، ولو أحدث بيعرض التحديث، وبينزّل الملف ويتأكد من apksha قبل ما يفتح المثبّت.
-ver=2.40.6
-apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.40.6.apk
-apksha=c6ceef1fc91660b4948067ecf6dfe65454ad3b403b113523e3acc344b2ab4987
-
+ver=2.40.7
+apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.40.7.apk
+apksha=cbb3c6e64b5815ce63b9c636ff4dfa5a7163d870687eca7a03dfeff7346afe2c
 # ===== التحديث الصغير (باتشات) =====
 # كل إدخال بيشتغل بس على النسخة اللي في -from بتاعه. التطبيق بياخد الإدخال اللي -from بتاعه = النسخة المثبتة،
 # ولو مفيش إدخال مطابق بينزّل الملف الكامل. (نسخ 2.39.29 وأقدم بتقرا الإدخال الأول بس.)
-
 # سعر لون الطلقات في المتجر (بالعملات)
 tr=150
-
 # تكلفة ترقية القدرات، ٣ أرقام بالترتيب
 ab=1500,4000,9000
-
 # جايزة المهمة اليومية / التحدي
 mission=500
 challenge=1500
-
 # الهدايا (لفل أ / لفل ب)
 gift_a=5000
 gift_b=8000
-
 # بونص الكومبو لكل قتلة متتالية
 combo=10
-
 # مكافآت ماتش الكورة: فوز / تعادل / خسارة
 foot_win=60
 foot_draw=25
 foot_lose=10
-
 # مكافآت السباق: المركز الأول / التاني / التالت / الباقي
 race_1=60
 race_2=40
 race_3=25
 race_4=10
-
 # السلة: عملات لكل نقطة / بونص الفوز / بونص لكل مستوى
 bask_per=3
 bask_win=15
 bask_lvl=2
-
 # اللينك اللي بيتحط في «شارك»
 share=https://github.com/ahmed07077/oday-game-app/releases/latest
-
 # سيرفر الواي فاي الافتراضي (شيل علامة # عشان يشتغل)
 # server=192.168.1.10:7777
-
 # «إيه الجديد» اللي بيتعرض في التطبيق — كل صفحة بينها |
-
-news=الجديد في 2.40.6: لمس أدق، ومفيش حاجة بتفشل في صمت.|• أزرار المتجر ما بقتش بتداخل بعضها: قبل كده اللي بيدوس على حرف سلاح كان ممكن يشتري السلاح اللي فوقه. دلوقتي كل زرار بياخد دوسة صح.|• ٥٦ منطقة لمس كانت بتتداخل بين زرارين — بقت صفر.|• سهمَي اللوبي بقوا أوسع للمس من غير ما شكلهم يتغيّر.|• لو استرجاع النسخة الاحتياطية فشل، اللعبة بتقولك السبب بدل ما تسكت.|• لو التحديث اتحمّل ومش قادر يتثبّت، اللعبة بتقولك إنه مستني، بدل ما تسيبك تفتكر إنه اتثبّت.|• لو شيت المشاركة فتح ومش هينفع نتأكد إن النسخة اتبعتت، اللعبة بتقولك تتأكد بنفسك.|• «المركز ٠ من ٤» في السباق بقت «المركز — من ٤» قبل ما السباق يبدأ، لأن مفيش مركز صفر.|• نص تعليمات السباق كان مقطوع («نفس في العجلة») — اتظبط.|• سطرين في إعداد ماتش الكورة كانوا فوق بعض، والتايمر كان لازق في النتيجة — اتفصلوا.|• مفيش أي تغيير في اللعب.
-instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.28-to-2.40.6.odp
-instinct-patch-1-sha=825ee995c300a425f159e537592ffd04bc3b9b82b700cefa7fefb74c0a8ec7ae
-instinct-patch-1-size=513250
+news=الجديد في 2.40.7: أيقونات بمقاس واحد، وشبكة إعدادات مرتبة.|• أيقونات كروت المينيو وكروت الإعدادات بقت كلها مقاس واحد (٦٢) بدل ٥٨ و٦٦.|• كارت «عن اللعبة» بقى صف كامل بعرض الشاشة بدل كارت لوحده وجنبه فراغ.|• أيقونات الأزرار في كل الثيمات بقت بنفس الحجم.|• مفيش أي تغيير في اللعب ولا في الأرقام ولا في الأسعار.
+instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.28-to-2.40.7.odp
+instinct-patch-1-sha=59cac2ca580af565cb92d2b74c8b6a0fb9ae1fce229b610b7ab42bc50f9b6718
+instinct-patch-1-size=512818
 instinct-patch-1-from=2.39.28
-instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.30-to-2.40.6.odp
-instinct-patch-2-sha=c7073fb178b7706375d3adfe37afc676a80582438de9d12eb53c2ff7381f6a6d
-instinct-patch-2-size=506484
-instinct-patch-2-from=2.39.30
-instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.27-to-2.40.6.odp
-instinct-patch-3-sha=ef43813ed786a3da6beb4cb6e0b4aeac2baf6b433c6aad0cce77f2737d1f1672
-instinct-patch-3-size=513452
-instinct-patch-3-from=2.39.27
-instinct-patch-4=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.29-to-2.40.6.odp
-instinct-patch-4-sha=72ee4236669d58d5ddd33f7ec2c10adca32267df7cf65c843b402a5bae407089
-instinct-patch-4-size=499674
-instinct-patch-4-from=2.39.29
+instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.6-to-2.40.7.odp
+instinct-patch-2-sha=08010e68c762a59d5be4dcef295b99add5f70669b13d476656f3153191b03bb6
+instinct-patch-2-size=329220
+instinct-patch-2-from=2.40.6
+instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.30-to-2.40.7.odp
+instinct-patch-3-sha=d3b3c421b8791fdd746d11f8abbcdfbabd556b56cdbce84a2d6b4d7e989c2d21
+instinct-patch-3-size=492698
+instinct-patch-3-from=2.39.30
+instinct-patch-4=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.27-to-2.40.7.odp
+instinct-patch-4-sha=6df5145ec6c46839dd34f796e32a644799ac10269ecd03844e4057a3fd714053
+instinct-patch-4-size=513132
+instinct-patch-4-from=2.39.27
