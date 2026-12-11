@@ -5,9 +5,9 @@
 # ===== التحديث من جوه التطبيق =====
 # غيّر التلاتة دول مع كل بناء جديد. اللينك لازم يكون دائم على GitHub (مش gofile ولا أي لينك مؤقت).
 # التطبيق بيقارن ver بالنسخة اللي على الموبايل، ولو أحدث بيعرض التحديث، وبينزّل الملف ويتأكد من apksha قبل ما يفتح المثبّت.
-ver=2.40.8
-apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.40.8.apk
-apksha=7797ea2882a7ed4af5f10e614ba99055b4bd42c9ef5291f16f04dbf4dc26c5d5
+ver=2.40.9
+apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.40.9.apk
+apksha=658ebda30b4fc348c53a7d20aa84d49154a6e516e3c29dd25ba6770fed58f2fd
 # ===== التحديث الصغير (باتشات) =====
 # كل إدخال بيشتغل بس على النسخة اللي في -from بتاعه. التطبيق بياخد الإدخال اللي -from بتاعه = النسخة المثبتة،
 # ولو مفيش إدخال مطابق بينزّل الملف الكامل. (نسخ 2.39.29 وأقدم بتقرا الإدخال الأول بس.)
@@ -41,20 +41,20 @@ share=https://github.com/ahmed07077/oday-game-app/releases/latest
 # سيرفر الواي فاي الافتراضي (شيل علامة # عشان يشتغل)
 # server=192.168.1.10:7777
 # «إيه الجديد» اللي بيتعرض في التطبيق — كل صفحة بينها |
-news=الجديد في 2.40.8: أيقونات بعائلة واحدة.|• الأيقونات كلها بقت مليانة زي بعض، مفيش واحدة خطوط وجنبها واحدة مليانة.|• سماكة الخط بقت واحدة في كل الأيقونات.|• أيقونة «قتال» كانت بتخرج بره المربع — بقت جوّه.|• التحديث الصغير شغال: ٣٤٤ كيلو بدل ٩٫٢٥ ميجا.|• مفيش أي تغيير في اللعب ولا في الأرقام.
-instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.28-to-2.40.8.odp
-instinct-patch-1-sha=f844d336315819dcc3712719445fe90408149ca5f12631cfb7220b49be33a1bc
-instinct-patch-1-size=494803
+news=الجديد في 2.40.9: التحديث بيشتغل على أي شبكة.|• كان التطبيق فاكر إن مفيش إنترنت وهو متصل، فشاشة التحديث كانت بتقف من غير زرار تنزيل. اتصلح.|• زرار «نزّل دلوقتي» بقى ظاهر دايمًا، حتى لو التطبيق مش متأكد من نوع الشبكة.|• التنزيل على بيانات الموبايل مسموح، وبيقولك الحجم قبل ما تبدأ.|• التحديث الصغير (٣٧٧ كيلو) شغال بدل ٩٫٢٥ ميجا.|• مفيش أي تغيير في اللعب ولا في الأرقام.
+instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.28-to-2.40.9.odp
+instinct-patch-1-sha=3431e48174809cfbe3c7bbe99cf17f566cda86bff8149df9da75e236d3c85204
+instinct-patch-1-size=512958
 instinct-patch-1-from=2.39.28
-instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.7-to-2.40.8.odp
-instinct-patch-2-sha=f40c52ef452b1cd910411fe6e98c717ca1f86f39a67d6b2f9351344402d6d602
-instinct-patch-2-size=343626
-instinct-patch-2-from=2.40.7
-instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.6-to-2.40.8.odp
-instinct-patch-3-sha=040ddb0721b4d34aad9c6305e6a87b2b86c441c4f654792dcbbd50379d59c063
-instinct-patch-3-size=343154
-instinct-patch-3-from=2.40.6
-instinct-patch-4=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.30-to-2.40.8.odp
-instinct-patch-4-sha=d4ac4cb1d4fe69e02e80ab8abf7e5e584b0e7bfa4f308108c8f7200479cf5634
-instinct-patch-4-size=513740
-instinct-patch-4-from=2.39.30
+instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.8-to-2.40.9.odp
+instinct-patch-2-sha=8fcafc45b91637a2ffa63454ac982175f7cb2391faf39570b1a59b23b1d665a7
+instinct-patch-2-size=377814
+instinct-patch-2-from=2.40.8
+instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.7-to-2.40.9.odp
+instinct-patch-3-sha=2afa51d6df472b6ee5a0a4111fa1338f0f4570e0a5960e84782c89aee0715b1f
+instinct-patch-3-size=349492
+instinct-patch-3-from=2.40.7
+instinct-patch-4=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.6-to-2.40.9.odp
+instinct-patch-4-sha=191b1c4711d60ef22086e316a029ddaee4041ecf1a8fe911f8c69bddea981b9f
+instinct-patch-4-size=377722
+instinct-patch-4-from=2.40.6
