@@ -6,25 +6,13 @@
 # ===== التحديث من جوه التطبيق =====
 # غيّر التلاتة دول مع كل بناء جديد. اللينك لازم يكون دائم على GitHub (مش gofile ولا أي لينك مؤقت).
 # التطبيق بيقارن ver بالنسخة اللي على الموبايل، ولو أحدث بيعرض التحديث، وبينزّل الملف ويتأكد من apksha قبل ما يفتح المثبّت.
-ver=2.39.30
-apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.39.30.apk
-apksha=7f8498d372c21802cedf7bae7b2536b703d7c86c4992b73ab106fec577a1f53c
+ver=2.40.6
+apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.40.6.apk
+apksha=c6ceef1fc91660b4948067ecf6dfe65454ad3b403b113523e3acc344b2ab4987
 
 # ===== التحديث الصغير (باتشات) =====
 # كل إدخال بيشتغل بس على النسخة اللي في -from بتاعه. التطبيق بياخد الإدخال اللي -from بتاعه = النسخة المثبتة،
 # ولو مفيش إدخال مطابق بينزّل الملف الكامل. (نسخ 2.39.29 وأقدم بتقرا الإدخال الأول بس.)
-instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.28-to-2.39.30.odp
-instinct-patch-1-sha=524f2369a09812dcd8d3621ad6177356de01eb88e1f9756a30c818d37f92ef5d
-instinct-patch-1-size=356830
-instinct-patch-1-from=2.39.28
-instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.29-to-2.39.30.odp
-instinct-patch-2-sha=08aedfd3dcf09e8682b3515bf6266cb7ee8db48803be54b23c4044e0f229a061
-instinct-patch-2-size=301753
-instinct-patch-2-from=2.39.29
-instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.27-to-2.39.30.odp
-instinct-patch-3-sha=db5e2aa7ad033c4a4f987e2cd3654c387f71181895d737057f2c8b46d40f7d51
-instinct-patch-3-size=362247
-instinct-patch-3-from=2.39.27
 
 # سعر لون الطلقات في المتجر (بالعملات)
 tr=150
@@ -66,4 +54,21 @@ share=https://github.com/ahmed07077/oday-game-app/releases/latest
 # server=192.168.1.10:7777
 
 # «إيه الجديد» اللي بيتعرض في التطبيق — كل صفحة بينها |
-news=الجديد في 2.39.30: التحميل بيكمّل بعد ما تقفل اللعبة.|لو التنزيل اتقطع أو قفلت اللعبة في النص، المرة الجاية بيكمّل من آخر بايت نزل، مش من الأول.|لو النت فصل ورجع كذا مرة، التحميل بيكمّل برضه بدل ما يبدأ من جديد.|الباتش الصغير بقى بيتحمّل بنفس الطريقة، فلو اتقطع بيكمّل.|اللعبة بقت تقرا لحد ٤ باتشات في ملف الإعدادات، وبتاخد الباتش المتعمل للنسخة اللي عندك بالظبط؛ ولو مفيش باتش للنسخة دي بتنزّل الملف الكامل.|الحجم اللي في شاشة التحديث هو نفس اللي بيتنزّل فعلاً.|مفيش أي تغيير في اللعب ولا في التصميم.
+
+news=الجديد في 2.40.6: لمس أدق، ومفيش حاجة بتفشل في صمت.|• أزرار المتجر ما بقتش بتداخل بعضها: قبل كده اللي بيدوس على حرف سلاح كان ممكن يشتري السلاح اللي فوقه. دلوقتي كل زرار بياخد دوسة صح.|• ٥٦ منطقة لمس كانت بتتداخل بين زرارين — بقت صفر.|• سهمَي اللوبي بقوا أوسع للمس من غير ما شكلهم يتغيّر.|• لو استرجاع النسخة الاحتياطية فشل، اللعبة بتقولك السبب بدل ما تسكت.|• لو التحديث اتحمّل ومش قادر يتثبّت، اللعبة بتقولك إنه مستني، بدل ما تسيبك تفتكر إنه اتثبّت.|• لو شيت المشاركة فتح ومش هينفع نتأكد إن النسخة اتبعتت، اللعبة بتقولك تتأكد بنفسك.|• «المركز ٠ من ٤» في السباق بقت «المركز — من ٤» قبل ما السباق يبدأ، لأن مفيش مركز صفر.|• نص تعليمات السباق كان مقطوع («نفس في العجلة») — اتظبط.|• سطرين في إعداد ماتش الكورة كانوا فوق بعض، والتايمر كان لازق في النتيجة — اتفصلوا.|• مفيش أي تغيير في اللعب.
+instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.28-to-2.40.6.odp
+instinct-patch-1-sha=825ee995c300a425f159e537592ffd04bc3b9b82b700cefa7fefb74c0a8ec7ae
+instinct-patch-1-size=513250
+instinct-patch-1-from=2.39.28
+instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.30-to-2.40.6.odp
+instinct-patch-2-sha=c7073fb178b7706375d3adfe37afc676a80582438de9d12eb53c2ff7381f6a6d
+instinct-patch-2-size=506484
+instinct-patch-2-from=2.39.30
+instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.27-to-2.40.6.odp
+instinct-patch-3-sha=ef43813ed786a3da6beb4cb6e0b4aeac2baf6b433c6aad0cce77f2737d1f1672
+instinct-patch-3-size=513452
+instinct-patch-3-from=2.39.27
+instinct-patch-4=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.29-to-2.40.6.odp
+instinct-patch-4-sha=72ee4236669d58d5ddd33f7ec2c10adca32267df7cf65c843b402a5bae407089
+instinct-patch-4-size=499674
+instinct-patch-4-from=2.39.29
