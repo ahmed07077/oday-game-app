@@ -54,3 +54,7 @@ instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main
 instinct-patch-3-sha=2e8dd5621fcda74015145b02636f3e739aab4ad3cf61fef40ae40438651be845
 instinct-patch-3-size=350729
 instinct-patch-3-from=2.40.7
+instinct-patch-4=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-patch-2.39.30-to-2.40.10.odp
+instinct-patch-4-sha=75952d7f1c1aa15cea7f3a41889551f9f7d07d0e3d40cc5298836fa62ccd0e20
+instinct-patch-4-size=514391
+instinct-patch-4-from=2.39.30
