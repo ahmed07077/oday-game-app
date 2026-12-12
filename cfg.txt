@@ -5,9 +5,9 @@
 # ===== التحديث من جوه التطبيق =====
 # غيّر التلاتة دول مع كل بناء جديد. اللينك لازم يكون دائم على GitHub (مش gofile ولا أي لينك مؤقت).
 # التطبيق بيقارن ver بالنسخة اللي على الموبايل، ولو أحدث بيعرض التحديث، وبينزّل الملف ويتأكد من apksha قبل ما يفتح المثبّت.
-ver=2.40.9
-apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-oday-2.40.9.apk
-apksha=658ebda30b4fc348c53a7d20aa84d49154a6e516e3c29dd25ba6770fed58f2fd
+ver=2.40.10
+apk=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/1-1-oday-2.40.10.apk
+apksha=235cd98d7f8400978e6484d710b0c65e499916804e7cbbb9c5fa009bcc7e86cf
 # ===== التحديث الصغير (باتشات) =====
 # كل إدخال بيشتغل بس على النسخة اللي في -from بتاعه. التطبيق بياخد الإدخال اللي -from بتاعه = النسخة المثبتة،
 # ولو مفيش إدخال مطابق بينزّل الملف الكامل. (نسخ 2.39.29 وأقدم بتقرا الإدخال الأول بس.)
@@ -41,20 +41,16 @@ share=https://github.com/ahmed07077/oday-game-app/releases/latest
 # سيرفر الواي فاي الافتراضي (شيل علامة # عشان يشتغل)
 # server=192.168.1.10:7777
 # «إيه الجديد» اللي بيتعرض في التطبيق — كل صفحة بينها |
-news=الجديد في 2.40.9: التحديث بيشتغل على أي شبكة.|• كان التطبيق فاكر إن مفيش إنترنت وهو متصل، فشاشة التحديث كانت بتقف من غير زرار تنزيل. اتصلح.|• زرار «نزّل دلوقتي» بقى ظاهر دايمًا، حتى لو التطبيق مش متأكد من نوع الشبكة.|• التنزيل على بيانات الموبايل مسموح، وبيقولك الحجم قبل ما تبدأ.|• التحديث الصغير (٣٧٧ كيلو) شغال بدل ٩٫٢٥ ميجا.|• مفيش أي تغيير في اللعب ولا في الأرقام.
-instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.39.28-to-2.40.9.odp
-instinct-patch-1-sha=3431e48174809cfbe3c7bbe99cf17f566cda86bff8149df9da75e236d3c85204
-instinct-patch-1-size=512958
-instinct-patch-1-from=2.39.28
-instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.8-to-2.40.9.odp
-instinct-patch-2-sha=8fcafc45b91637a2ffa63454ac982175f7cb2391faf39570b1a59b23b1d665a7
-instinct-patch-2-size=377814
+news=الجديد في 2.40.10: التحديث بقى ينزل على بيانات الموبايل، ومستحيل يعرضلك نسخة أقدم من اللي عندك.|• شاشة التحديث مابقتش تقول «محتاج إنترنت» والتليفون شغال على البيانات: الحجم بيبان قبل التنزيل، وزرار «نزّل دلوقتي» بيشتغل.|• لو طلبت التحديث وانت مشغول، الطلب مابيتوهش — بينزل أول ما توافق.|• لو السيرفر رجّع نسخة أقدم من نسختك، التطبيق بيرفضها ويكتب السبب في شاشة التشخيص، ومش بيعرضلك رقمها كأنها متاحة.|• أيقونات الأزرار بقت على نمط واحد (مليان) وبسمك خط واحد في كل الثيمات.|• مفيش أي تغيير في اللعب ولا في الأرقام ولا في الأسعار.
+instinct-patch-1=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/2-patch-2.40.9-to-2.40.10.odp
+instinct-patch-1-sha=60e6e185934b2b590dc8194a7c3b48867a7a70a4cd4c49f04bca3fca8d705808
+instinct-patch-1-size=316148
+instinct-patch-1-from=2.40.9
+instinct-patch-2=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/3-patch-2.40.8-to-2.40.10.odp
+instinct-patch-2-sha=3977354e1cbacab5134b333a0b09e6eae38b9ea6cf2bf86720e7073df8861b72
+instinct-patch-2-size=378555
 instinct-patch-2-from=2.40.8
-instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.7-to-2.40.9.odp
-instinct-patch-3-sha=2afa51d6df472b6ee5a0a4111fa1338f0f4570e0a5960e84782c89aee0715b1f
-instinct-patch-3-size=349492
+instinct-patch-3=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/4-patch-2.40.7-to-2.40.10.odp
+instinct-patch-3-sha=2e8dd5621fcda74015145b02636f3e739aab4ad3cf61fef40ae40438651be845
+instinct-patch-3-size=350729
 instinct-patch-3-from=2.40.7
-instinct-patch-4=https://raw.githubusercontent.com/ahmed07077/oday-game-app/main/patch-2.40.6-to-2.40.9.odp
-instinct-patch-4-sha=191b1c4711d60ef22086e316a029ddaee4041ecf1a8fe911f8c69bddea981b9f
-instinct-patch-4-size=377722
-instinct-patch-4-from=2.40.6
